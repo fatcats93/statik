@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photos - STATIK</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background-color: #ff6398;
+      font-family: Arial, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* ================= HEADER ================= */
+
+    .header {
+      width: 100%;
+      background-color: #ff8fb1;
+      padding: 22px 5%;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      border-bottom: 5px solid black;
+      position: relative;
+      z-index: 100;
+    }
+
+    .header a {
+      text-decoration: none;
+      font-size: clamp(20px, 2.5vw, 42px);
+      color: black;
+      font-weight: bold;
+      font-family: Arial, sans-serif;
+    }
+
+    /* ================= PAGE TITLE ================= */
+
+    .photo-title {
+      text-align: center;
+      font-size: clamp(55px, 10vw, 140px);
+      font-weight: 900;
+      letter-spacing: 5px;
+      margin: 35px auto 5px;
+      color: black;
+    }
+
+    .photo-subtitle {
+      text-align: center;
+      font-size: clamp(20px, 3vw, 36px);
+      font-weight: bold;
+      margin: 0 20px 35px;
+    }
+
+    /* ================= EVENT SECTION ================= */
+
+    .market-section {
+      width: 94%;
+      max-width: 1500px;
+      margin: 35px auto 60px;
+      padding: clamp(25px, 5vw, 65px);
+      background-color: #ffc0cb;
+      border: 5px solid black;
+      border-radius: 30px;
+      text-align: center;
+    }
+
+    .event-date {
+      display: inline-block;
+      background-color: #ff8fb1;
+      border: 3px solid black;
+      border-radius: 15px;
+      padding: 12px 25px;
+      font-size: clamp(18px, 2vw, 28px);
+      font-weight: bold;
+      margin-bottom: 25px;
+    }
+
+    .market-section h2 {
+      font-size: clamp(30px, 4.5vw, 65px);
+      line-height: 1.15;
+      margin: 0 0 25px;
+      font-weight: bold;
+    }
+
+    .market-section p {
+      font-size: clamp(20px, 2.5vw, 36px);
+      line-height: 1.5;
+      margin: 0 auto 30px;
+      max-width: 1150px;
+    }
+
+    .market-section img {
+      display: block;
+      width: 100%;
+      max-width: 850px;
+      height: auto;
+      margin: 0 auto;
+      border: 5px solid black;
+      border-radius: 20px;
+    }
+
+    .market-highlight {
+      font-weight: bold;
+    }
+
+    /* ================= TABLETS ================= */
+
+    @media screen and (max-width: 900px) {
+      .header {
+        padding: 18px 10px;
+        gap: 15px;
+      }
+
+      .header a {
+        font-size: 20px;
+      }
+
+      .market-section {
+        padding: 35px 25px;
+      }
+    }
+
+    /* ================= PHONES ================= */
+
+    @media screen and (max-width: 600px) {
+      .header {
+        flex-wrap: wrap;
+        padding: 15px 5px;
+        gap: 8px;
+      }
+
+      .header a {
+        font-size: 16px;
+      }
+
+      .photo-title {
+        font-size: 55px;
+        letter-spacing: 2px;
+        margin-top: 25px;
+      }
+
+      .photo-subtitle {
+        font-size: 20px;
+        margin-bottom: 25px;
+      }
+
+      .market-section {
+        width: 94%;
+        margin: 25px auto 40px;
+        padding: 25px 18px;
+        border-width: 3px;
+        border-radius: 20px;
+      }
+
+      .market-section h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+      }
+
+      .market-section p {
+        font-size: 19px;
+        line-height: 1.5;
+        margin-bottom: 25px;
+      }
+
+      .market-section img {
+        border-width: 3px;
+        border-radius: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <div class="header">
+    <a href="index.html">Home</a>
+    <a href="purchase.html">Purchase</a>
+    <a href="submitart.html">Submit Art</a>
+    <a href="photo.html">Photos</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <!-- PAGE TITLE -->
+
+  <h1 class="photo-title">PHOTOS</h1>
+
+  <p class="photo-subtitle">
+    STATIK Events &amp; Memories
+  </p>
+
+  <!-- DEMAREST OKTOBERFEST EVENT -->
+
+  <section class="market-section">
+
+    <div class="event-date">
+      Demarest Nature Center Oktoberfest
+    </div>
+
+    <h2>Thank You for Supporting STATIK!</h2>
+
+    <p>
+      Thank you to everyone who joined us at
+      <span class="market-highlight">
+        Demarest Nature Center Oktoberfest!
+      </span>
+      Together, we raised
+      <span class="market-highlight">$140</span>,
+      which will soon be donated to nonprofits supporting
+      children in underserved communities. Thank you for
+      helping us support young artists and make a difference!
+    </p>
+
+    <img src="MARKET.jpeg"
+         alt="STATIK at Demarest Nature Center Oktoberfest">
+
+  </section>
+
+  <!-- ADD FUTURE EVENTS BELOW THIS LINE -->
+
+</body>
+</html>
