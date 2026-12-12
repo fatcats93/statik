@@ -1,71 +1,85 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>STATIK Purchase</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STATIK - Purchase</title>
 
   <style>
+    * {
+      box-sizing: border-box;
+    }
 
     body {
       margin: 0;
       background-color: #ff6398;
       font-family: Arial, sans-serif;
+      color: #000;
       overflow-x: hidden;
     }
 
-    * {
-      font-family: Arial, sans-serif !important;
-      box-sizing: border-box;
-    }
+    /* ================= HEADER ================= */
 
     .header {
       width: 100%;
       background-color: #ff8fb1;
-      padding: 60px 0;
+      padding: 22px 5%;
       display: flex;
       justify-content: space-around;
       align-items: center;
-      border-bottom: 7px solid black;
+      border-bottom: 5px solid black;
       position: relative;
-      z-index: 10;
+      z-index: 100;
     }
 
     .header a {
       text-decoration: none;
-      font-size: 74px;
+      font-size: clamp(20px, 2.5vw, 42px);
       color: black;
       font-weight: bold;
+      font-family: Arial, sans-serif;
     }
+
+    /* ================= STATIK TITLE ================= */
 
     .title {
-      width: 100%;
-      max-width: 3000px;
+      width: min(85%, 1400px);
       display: block;
-      margin: 10px auto 0;
+      margin: 30px auto 0;
+      position: relative;
+      z-index: 1;
     }
 
+    /* ================= PURCHASE CONTAINER ================= */
+
     .purchase-container {
-      width: 100%;
+      width: 94%;
+      max-width: 1500px;
+      margin: -350px auto 60px;
+      padding: clamp(30px, 5vw, 80px);
+      background-color: #ffc0cb;
+      border: 5px solid black;
+      border-radius: 30px;
+
       display: flex;
       justify-content: center;
       align-items: center;
 
-      padding: 0 80px;
-
-      margin-top: -820px;
-
       position: relative;
-      z-index: 999;
+      z-index: 10;
     }
 
+    /* ================= PURCHASE BUTTON ================= */
+
     .purchase-btn {
-      width: 1400px;
-      height: 1000px;
+      width: 90%;
+      max-width: 850px;
+      min-height: 250px;
 
       background-color: #ff8fb1;
-      border: 16px solid black;
-      border-radius: 220px;
+      border: 5px solid black;
+      border-radius: 40px;
 
       display: flex;
       justify-content: center;
@@ -73,51 +87,87 @@
 
       text-decoration: none;
       color: black;
-
       font-weight: bold;
-      font-size: 170px;
+      font-size: clamp(35px, 5vw, 75px);
       text-align: center;
-      line-height: 1.05;
+      line-height: 1.15;
 
-      padding: 40px;
+      padding: 35px;
 
-      transition: 0.2s ease;
+      transition: background-color 0.3s,
+                  transform 0.3s;
     }
 
     .purchase-btn:hover {
-      transform: scale(1.05);
+      background-color: #ff6398;
+      transform: scale(1.04);
     }
 
-    @media screen and (max-width: 1024px) {
+    /* ================= TABLETS ================= */
 
+    @media screen and (max-width: 900px) {
       .header {
-        flex-wrap: wrap;
-        padding: 25px 10px;
+        padding: 18px 10px;
         gap: 15px;
       }
 
       .header a {
-        font-size: 28px;
+        font-size: 20px;
       }
 
       .title {
-        width: 95%;
-        margin: 5px auto 0;
+        width: 90%;
+        margin-top: 40px;
       }
 
       .purchase-container {
-        justify-content: center;
-        margin-top: -250px;
-        padding: 20px;
+        margin: -220px auto 50px;
+        padding: 40px 25px;
+        border-radius: 25px;
       }
 
       .purchase-btn {
         width: 95%;
-        height: 420px;
-        font-size: 78px;
-        border-radius: 140px;
+        min-height: 220px;
+        font-size: 45px;
+        border-radius: 30px;
+      }
+    }
+
+    /* ================= PHONES ================= */
+
+    @media screen and (max-width: 600px) {
+      .header {
+        flex-wrap: wrap;
+        padding: 15px 5px;
+        gap: 8px;
       }
 
+      .header a {
+        font-size: 16px;
+      }
+
+      .title {
+        width: 95%;
+        margin-top: 30px;
+      }
+
+      .purchase-container {
+        width: 94%;
+        margin: -100px auto 40px;
+        padding: 30px 18px;
+        border-width: 3px;
+        border-radius: 20px;
+      }
+
+      .purchase-btn {
+        width: 100%;
+        min-height: 160px;
+        font-size: 32px;
+        padding: 25px 15px;
+        border-width: 3px;
+        border-radius: 25px;
+      }
     }
 
   </style>
@@ -125,14 +175,21 @@
 
 <body>
 
+  <!-- HEADER -->
+
   <div class="header">
     <a href="index.html">Home</a>
     <a href="purchase.html">Purchase</a>
     <a href="submitart.html">Submit Art</a>
+    <a href="photo.html">Photos</a>
     <a href="contact.html">Contact</a>
   </div>
 
-  <img src="hometitle1.jpg" class="title">
+  <!-- STATIK TITLE -->
+
+  <img src="hometitle1.jpg" class="title" alt="STATIK">
+
+  <!-- PURCHASE SECTION -->
 
   <div class="purchase-container">
 
@@ -140,6 +197,7 @@
       class="purchase-btn"
       href="https://veronique826.gumroad.com/l/nautxo"
       target="_blank"
+      rel="noopener noreferrer"
     >
       Physical Copy ($10)
     </a>
